@@ -1,0 +1,13 @@
+<group name="nvr,security">
+  <rule id="100100" level="8">
+    <description>NVR unauthorized HLS access</description>
+    <match>SECURITY_HLS_FORBIDDEN</match>
+  </rule>
+</group>
+
+<group name="nvr,attack">
+  <rule id="100101" level="12" frequency="5" timeframe="60">
+    <if_matched_sid>100100</if_matched_sid>
+    <description>NVR HLS brute-force or scraping detected</description>
+  </rule>
+</group>

@@ -1,0 +1,5 @@
+<decoder name="nvr-security-hls">
+  <prematch>SECURITY_HLS_</prematch>
+  <regex>SECURITY_HLS_(\w+) ip=(\S+) path=(\S+)</regex>
+  <order>action, srcip, url</order>
+</decoder>
